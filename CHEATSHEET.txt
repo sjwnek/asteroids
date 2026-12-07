@@ -1,0 +1,12 @@
+Machine A:
+git add .
+git commit -m "Describe your changes"
+git push
+
+Machine B:
+git pull
+
+Between - uv sync
+
+
+GitHub path - https://github.com/sjwnek/asteroids
