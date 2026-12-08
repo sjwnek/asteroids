@@ -10,3 +10,4 @@ Between - uv sync
 
 
 GitHub path - https://github.com/sjwnek/asteroids
+Pygame Docs - https://www.pygame.org/docs/ 
