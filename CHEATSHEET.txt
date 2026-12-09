@@ -7,7 +7,8 @@ Machine B:
 git pull
 
 Between - uv sync
-
+Activate - source .venv/bin/activate
+Deactivate turns off uv environment
 
 GitHub path - https://github.com/sjwnek/asteroids
 Pygame Docs - https://www.pygame.org/docs/ 
